@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "lib": ["ESNext"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "noEmit": true,
+    "types": ["vitest/globals"],
+    "noImplicitAny": false
+  },
+  "include": ["./src", "tsup.config.ts", "vitest.config.ts"]
+}
